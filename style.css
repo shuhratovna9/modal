@@ -1,0 +1,48 @@
+body{
+    background-color: bisque;
+    text-align: center;
+background-size: 100%;
+background-repeat: no-repeat;
+background-image: url(/city.jpg);
+}
+#mod{
+    padding: 10px 20px;
+    background-color: aqua;
+     border-radius: 6px;
+
+}
+.modal{
+    width: 600px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+    border: 1px solid black;
+}
+.hed{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#btn{
+    background-color: red;
+    color: white;
+    font-size: 25px;
+    border-radius: 5px;
+}
+.hidden{
+    display: none;
+}
+
+.back{
+    position: fixed;
+    background-color: rgb(0, 0, 0, 0.5);
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: -1;
+  
+    
+}
+
+
